@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**silvinurfazri6-sudo/Silvinurfazri6-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Silvi Nurfazri 👋
 
-Here are some ideas to get you started:
+### Network Engineering Enthusiast | Telkom University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a D3 Application Software Engineering student at Telkom University with an interest in Network Engineering and Computer Networking.
+
+## About Me
+- 🎓 D3 Application Software Engineering Student
+- 🌐 Interested in Network Engineering
+- 💻 Interested in Computer Networking
+- 🔐 Learning Network Security
+- 🎯 Goal: Become a Professional Network Engineer
+
+## Skills & Technologies
+- Computer Networking
+- TCP/IP
+- IP Addressing
+- Network Troubleshooting
+- Cisco Packet Tracer
+
+## Connect With Me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/silvi-nurfazri-754030355?utm_source=share_via&utm_content=profile&utm_medium=member_android)
