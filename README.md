@@ -1,23 +1,20 @@
+# Halo, saya Silvi Nurfazri! 👋
 
-# Hi, I'm Silvi Nurfazri 👋
+Saya merupakan mahasiswa D3 Teknik Informatika yang tertarik pada pengembangan web, UI/UX Design, dan pengelolaan database.
 
-### Network Engineering Enthusiast | Telkom University
+## Skills
+- HTML & CSS
+- PHP & Laravel
+- Java
+- MySQL
+- Git & GitHub
+- UI/UX Design
 
-I'm a D3 Application Software Engineering student at Telkom University with an interest in Network Engineering and Computer Networking.
-
-## About Me
-- 🎓 D3 Application Software Engineering Student
-- 🌐 Interested in Network Engineering
-- 💻 Interested in Computer Networking
-- 🔐 Learning Network Security
-- 🎯 Goal: Become a Professional Network Engineer
-
-## Skills & Technologies
+## Bidang yang Saya Pelajari
+- Web Development
+- Database Management
 - Computer Networking
-- TCP/IP
-- IP Addressing
-- Network Troubleshooting
-- Cisco Packet Tracer
+- Software Development
 
-## Connect With Me
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/silvi-nurfazri-754030355?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+## Connect with Me
+- LinkedIn: (https://www.linkedin.com/in/silvi-nurfazri-754030355?utm_source=share_via&utm_content=profile&utm_medium=member_android)
